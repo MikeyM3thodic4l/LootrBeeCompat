@@ -1,0 +1,11 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.example.lootrbeecompat.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ConfigurableBeeMixin",
+    "PollinateGoalMixin"
+  ],
+  "injectors": { "defaultRequire": 0 }
+}
